@@ -6,9 +6,6 @@ Este repositorio contiene la guía paso a paso y el código fuente para implemen
 
 ## 👨‍🏫 Datos de la Asignatura
 * **Docente:** MGTI. Saul Isai Soto Ortiz
-* **Contacto:** saul_soto@uaeh.edu.mx
-* **Institución:** Universidad Autónoma del Estado de Hidalgo (UAEH)
-* **Programa Educativo:** TICs (6to Semestre)
 
 ---
 
