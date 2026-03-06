@@ -37,7 +37,7 @@ Para llevar a cabo esta práctica por equipo, necesitarán:
 * ⬛ **Cable Negro (GND):** Al pin **GND** del ESP32.
 * 🟥 **Cable Rojo (VCC):** Al pin **3V3** (o **5V/VIN** si el relay no hace clic) del ESP32.
 * ⬜ **Cable Blanco (NC):** No conectado.
-* 🟨 **Cable Amarillo (Señal):** Al pin **GPIO 8** del ESP32.
+* 🟨 **Cable Amarillo (Señal):** Al pin **GPIO 4 ** del ESP32.
 
 **B. Potencia (Relay al Foco):**
 1. El hilo **Neutro** de la clavija va directo al socket del foco.
